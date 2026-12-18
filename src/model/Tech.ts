@@ -38,4 +38,9 @@ export enum TechName {
   PYTHON = 'Python',
   RASPBERRY_PI = 'Raspberry Pi 4',
   CLAUDE_API = 'Claude API',
+  GO = 'Go',
+  POSTGRESQL = 'PostgreSQL',
+  MCP = 'MCP',
+  CLOUD_RUN = 'Google Cloud Run',
+  FIREBASE = 'Firebase',
 }
