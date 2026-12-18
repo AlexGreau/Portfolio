@@ -144,6 +144,23 @@ const profilePic = new URL('../assets/img/me.jpg', import.meta.url).href
 
 const projects = ref<Array<Project>>([
   {
+    id: 3,
+    name: 'Tally',
+    techStack: [
+      TechName.REACT,
+      TechName.TS,
+      TechName.GO,
+      TechName.POSTGRESQL,
+      TechName.MCP,
+      TechName.CLOUD_RUN,
+      TechName.FIREBASE,
+    ],
+    status: Status.IN_PROGRESS,
+    description:
+      'Tally is my personal finance tracker. Expenses come in from a typed line in the app, from Telegram, or from AI agents through an MCP server; anything an agent adds waits as a draft until I approve it. It has a React, TypeScript and shadcn frontend, a Go API on Cloud Run with Postgres on Neon, money handled as exact decimals, Google sign-in limited to an allowlist, and releases deployed only from version tags after CI.',
+    link: 'https://tillytally.web.app',
+  },
+  {
     id: 1,
     name: 'Portfolio Website',
     techStack: [TechName.VUE, TechName.HTML_SCSS, TechName.TS],
@@ -203,7 +220,7 @@ const WorkExperiences = ref<Array<WorkExp>>([
       'Redesigned payment gateway workflows and client integration layers, boosting checkout conversion by 30%.',
       'Partnered with backend engineers to review API specifications and data payloads for new features, ensuring clean frontend integration and interface performance.',
       'Implemented A/B testing and telemetry frameworks to evaluate user behaviour and validate feature rollouts, fostering data-driven decision-making.',
-      'Building native wallet support and smart-contract integration into the payment form (in progress); scoped the delivery options and risks in a decision doc so the team could ship an MVP on the legacy stack.',
+      'Single-handedly building native wallet support and smart-contract integration into the payment form across EVM chains (Ethereum, Polygon, Arbitrum) and major wallet SDKs; scoped the delivery options and risks in a decision doc so the team could ship an MVP on the legacy stack.',
       'Adopted Claude Code in my daily workflow to ship faster, while still scoping each problem, reviewing every change and owning what ships.',
     ],
     techs: [
